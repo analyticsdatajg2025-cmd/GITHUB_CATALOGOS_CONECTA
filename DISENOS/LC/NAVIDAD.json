@@ -1,0 +1,202 @@
+{
+  "nombre": "NAVIDAD",
+  "tienda": "LC",
+  "comentario": "Basado en «BLACK WEEK»",
+  "campana": "NAVIDAD",
+  "base": "LC",
+  "actualizado": "2026-11-30 16:46",
+  "formatos": {
+    "PPL": {
+      "foto": {
+        "x": 430,
+        "y": 252,
+        "w": 639,
+        "h": 577,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 29,
+        "y": 500,
+        "w": 435,
+        "tam": 43,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 48,
+        "max_lineas": 1,
+        "alinear": "centro"
+      },
+      "nombre": {
+        "x": 40,
+        "y": 562,
+        "w": 412,
+        "tam": 22,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 30,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 147,
+        "y": 643,
+        "w": 200,
+        "tam": 14,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#FFFFFF",
+        "interlineado": 17,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 50,
+        "y": 1030,
+        "w": 980,
+        "tam": 11,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 14,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 425,
+          "y": 862,
+          "w": 231,
+          "h": 77
+        }
+      ]
+    },
+    "STORY": {
+      "foto": {
+        "x": 232,
+        "y": 566,
+        "w": 617,
+        "h": 617,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 208,
+        "y": 1237,
+        "w": 664,
+        "tam": 53,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 60,
+        "max_lineas": 1,
+        "alinear": "centro"
+      },
+      "nombre": {
+        "x": 41,
+        "y": 1316,
+        "w": 999,
+        "tam": 28,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 41,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 341,
+        "y": 1389,
+        "w": 399,
+        "tam": 22,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#FFFFFF",
+        "interlineado": 22,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 65,
+        "y": 1807,
+        "w": 950,
+        "tam": 12,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 15,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 408,
+          "y": 1426,
+          "w": 275,
+          "h": 92
+        }
+      ]
+    },
+    "DISPLAY": {
+      "foto": {
+        "x": 481,
+        "y": 96,
+        "w": 389,
+        "h": 389,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 85,
+        "y": 219,
+        "w": 300,
+        "tam": 34,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 40,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "nombre": {
+        "x": 33,
+        "y": 268,
+        "w": 404,
+        "tam": 19,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 27,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 135,
+        "y": 333,
+        "w": 200,
+        "tam": 13,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#FFFFFF",
+        "interlineado": 16,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 40,
+        "y": 497,
+        "w": 920,
+        "tam": 7,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 9,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 157,
+          "y": 362,
+          "w": 157,
+          "h": 52
+        }
+      ]
+    }
+  }
+}
