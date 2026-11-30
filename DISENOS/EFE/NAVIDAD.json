@@ -4,7 +4,7 @@
   "comentario": "Basado en «BLACK WEEK»",
   "campana": "NAVIDAD",
   "base": "EFERTON",
-  "actualizado": "2026-11-30 16:45",
+  "actualizado": "2026-11-30 17:12",
   "formatos": {
     "PPL": {
       "foto": {
@@ -50,7 +50,7 @@
       },
       "legales": {
         "x": 50,
-        "y": 1030,
+        "y": 1009,
         "w": 980,
         "tam": 11,
         "fuente": "Poppins-Regular.ttf",
@@ -62,26 +62,26 @@
       "imagenes": [
         {
           "etiqueta": "cta-EFE",
-          "archivo": "cta-EFE.png",
+          "archivo": "compra_aqui_sin_fondo.png",
           "x": 381,
-          "y": 900,
+          "y": 892,
           "w": 319,
-          "h": 59
+          "h": 62
         }
       ]
     },
     "STORY": {
       "foto": {
-        "x": 135,
-        "y": 479,
-        "w": 811,
-        "h": 811,
+        "x": 153,
+        "y": 465,
+        "w": 774,
+        "h": 774,
         "alinear_h": "centro",
         "alinear_v": "arriba"
       },
       "marca": {
         "x": 310,
-        "y": 1346,
+        "y": 1295,
         "w": 460,
         "tam": 53,
         "fuente": "Poppins-SemiBold.ttf",
@@ -92,7 +92,7 @@
       },
       "nombre": {
         "x": 41,
-        "y": 1403,
+        "y": 1353,
         "w": 999,
         "tam": 28,
         "fuente": "Poppins-SemiBold.ttf",
@@ -103,7 +103,7 @@
       },
       "sku": {
         "x": 341,
-        "y": 1460,
+        "y": 1407,
         "w": 399,
         "tam": 22,
         "fuente": "Poppins-Regular.ttf",
@@ -126,11 +126,11 @@
       "imagenes": [
         {
           "etiqueta": "cta-EFE",
-          "archivo": "cta-EFE.png",
+          "archivo": "compra_aqui_sin_fondo.png",
           "x": 381,
-          "y": 1499,
+          "y": 1455,
           "w": 319,
-          "h": 59
+          "h": 62
         }
       ]
     },
@@ -178,7 +178,7 @@
       },
       "legales": {
         "x": 40,
-        "y": 504,
+        "y": 495,
         "w": 920,
         "tam": 7,
         "fuente": "Poppins-Regular.ttf",
@@ -190,11 +190,11 @@
       "imagenes": [
         {
           "etiqueta": "cta-EFE",
-          "archivo": "cta-EFE.png",
+          "archivo": "compra_aqui_sin_fondo.png",
           "x": 129,
           "y": 395,
           "w": 193,
-          "h": 36
+          "h": 38
         }
       ]
     }
