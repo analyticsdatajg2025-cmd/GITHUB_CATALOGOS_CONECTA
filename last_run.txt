@@ -1,1 +1,1 @@
-2026-12-10 12:45 | Piezas generadas: 384 | filas nuevas en Resultados: 384 | filas actualizadas: 0 | errores: 0 | material antiguo borrado: 0
+2026-12-10 17:38 | Piezas generadas: 339 | filas nuevas en Resultados: 339 | filas actualizadas: 0 | errores: 0 | material antiguo borrado: 213
