@@ -90,6 +90,15 @@ def generar(tienda, data_input):
     return motor_efe.generar_diseno(data_input)
 
 
+# Los legales del Sheet traen los links en formato markdown («[www.x.pe](https://www.x.pe)») y se
+# dibujaban tal cual en la pieza. Se deja solo el texto visible del link: «www.x.pe».
+LINK_MD = re.compile(r"\[([^\]\n]+)\]\(\s*https?://[^)\s]*\s*\)")
+
+
+def legal_sin_links(texto):
+    return LINK_MD.sub(r"\1", texto) if isinstance(texto, str) else texto
+
+
 def coincide(fila):
     if SKUS and str(fila.get("SKU", "")).strip().upper() not in SKUS:
         return False
@@ -158,6 +167,8 @@ def main():
             sys.exit(1)
 
     data, res_sheet, viejos = motor_lc.get_sheets_data()
+    if "Legales" in data.columns:
+        data["Legales"] = data["Legales"].map(legal_sin_links)
     if CORRIDA_COMPLETA:
         # Todo va como fila nueva: 'Resultados' se borra justo antes de escribir.
         print("🧹 Corrida completa: 'Resultados' se borrara (desde la fila 2) y se escribira de nuevo.")
