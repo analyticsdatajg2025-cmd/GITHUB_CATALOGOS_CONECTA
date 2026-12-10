@@ -4,7 +4,7 @@
   "comentario": "Basado en «NAVIDAD»",
   "campana": "NAVIDAD 2",
   "base": "EFERTON",
-  "actualizado": "2026-12-10 22:43",
+  "actualizado": "2026-12-10 22:57",
   "formatos": {
     "PPL": {
       "foto": {
@@ -38,9 +38,9 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 136,
-        "y": 648,
-        "w": 200,
+        "x": 19,
+        "y": 623,
+        "w": 433,
         "tam": 14,
         "fuente": "Poppins-Regular.ttf",
         "color": "#FFFFFF",
@@ -102,9 +102,9 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 341,
-        "y": 1407,
-        "w": 399,
+        "x": 124,
+        "y": 1403,
+        "w": 833,
         "tam": 22,
         "fuente": "Poppins-Regular.ttf",
         "color": "#FFFFFF",
@@ -166,9 +166,9 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 125,
-        "y": 347,
-        "w": 200,
+        "x": 8,
+        "y": 335,
+        "w": 436,
         "tam": 13,
         "fuente": "Poppins-Regular.ttf",
         "color": "#FFFFFF",
