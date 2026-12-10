@@ -4,7 +4,7 @@
   "comentario": "Basado en «NAVIDAD»",
   "campana": "NAVIDAD 2",
   "base": "LC",
-  "actualizado": "2026-12-10 22:43",
+  "actualizado": "2026-12-10 22:57",
   "formatos": {
     "PPL": {
       "foto": {
@@ -38,9 +38,9 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 147,
-        "y": 643,
-        "w": 200,
+        "x": 23,
+        "y": 618,
+        "w": 448,
         "tam": 14,
         "fuente": "HurmeGeometricSans1.otf",
         "color": "#FFFFFF",
@@ -102,9 +102,9 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 341,
-        "y": 1389,
-        "w": 399,
+        "x": 151,
+        "y": 1386,
+        "w": 779,
         "tam": 22,
         "fuente": "HurmeGeometricSans1.otf",
         "color": "#FFFFFF",
@@ -166,9 +166,9 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 135,
-        "y": 333,
-        "w": 200,
+        "x": 45,
+        "y": 323,
+        "w": 381,
         "tam": 13,
         "fuente": "HurmeGeometricSans1.otf",
         "color": "#FFFFFF",
