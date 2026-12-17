@@ -1,229 +1,202 @@
 {
   "nombre": "AÑO NUEVO",
   "tienda": "EFE",
-  "comentario": "",
+  "comentario": "Basado en «NAVIDAD 2»",
   "campana": "AÑO NUEVO",
   "base": "EFERTON",
-  "actualizado": "2026-12-17 19:48",
+  "actualizado": "2026-12-17 20:20",
   "formatos": {
     "PPL": {
       "foto": {
-        "x": 217,
-        "y": 183,
-        "w": 647,
-        "h": 670,
+        "x": 441,
+        "y": 224,
+        "w": 639,
+        "h": 632,
         "alinear_h": "centro",
         "alinear_v": "arriba"
       },
       "marca": {
-        "x": 120,
-        "y": 896,
-        "w": 220,
-        "tam": 30,
-        "fuente": "Poppins-Medium.ttf",
-        "interlineado": 36,
+        "x": 18,
+        "y": 502,
+        "w": 435,
+        "tam": 43,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 48,
         "max_lineas": 1,
-        "alinear": "izq",
-        "color": "#FFFFFF"
+        "alinear": "centro"
       },
       "nombre": {
-        "x": 350,
-        "y": 867,
-        "w": 300,
-        "tam": 25,
-        "fuente": "Poppins-Medium.ttf",
-        "interlineado": 28,
-        "max_lineas": 3,
-        "alinear": "centro",
-        "color": "#FFFFFF"
+        "x": 17,
+        "y": 564,
+        "w": 437,
+        "tam": 22,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 30,
+        "max_lineas": 2,
+        "alinear": "centro"
       },
       "sku": {
-        "x": 350,
-        "y": 926,
-        "w": 300,
-        "tam": 22,
+        "x": 19,
+        "y": 623,
+        "w": 433,
+        "tam": 14,
         "fuente": "Poppins-Regular.ttf",
-        "interlineado": 26,
-        "alinear": "centro",
-        "max_lineas": 1,
-        "color": "#FFFFFF"
-      },
-      "precio": {
-        "x": 860,
-        "y": 896,
-        "alinear": "centro",
-        "tam_simbolo": 35,
-        "tam_numero": 90,
-        "fuente": "Poppins-ExtraBold.ttf",
-        "separacion": 8,
-        "tracking": -3,
-        "simbolo_v": "medio",
         "color": "#FFFFFF",
-        "simbolo": "S/",
-        "chapa": {
-          "alto": 108,
-          "pad_x": 20,
-          "radio": 15,
-          "color": "#FFA002"
-        }
+        "interlineado": 17,
+        "alinear": "centro",
+        "max_lineas": 1
       },
       "legales": {
-        "x": 90,
-        "y": 1008,
-        "w": 900,
-        "tam": 10,
+        "x": 50,
+        "y": 1015,
+        "w": 980,
+        "tam": 11,
         "fuente": "Poppins-Regular.ttf",
         "fuente_negrita": "Poppins-SemiBold.ttf",
         "color": "#FFFFFF",
-        "interlineado": 13,
+        "interlineado": 14,
         "justificar": true
-      }
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-EFE",
+          "archivo": "compra_aqui_sin_fondo.png",
+          "x": 381,
+          "y": 892,
+          "w": 319,
+          "h": 62
+        }
+      ]
     },
     "STORY": {
       "foto": {
-        "x": 62,
-        "y": 526,
-        "w": 956,
-        "h": 956,
+        "x": 154,
+        "y": 573,
+        "w": 774,
+        "h": 774,
         "alinear_h": "centro",
         "alinear_v": "arriba"
       },
       "marca": {
-        "x": 209,
-        "y": 1564,
-        "w": 380,
-        "tam": 44,
-        "fuente": "Poppins-Medium.ttf",
-        "interlineado": 52,
+        "x": 310,
+        "y": 1471,
+        "w": 460,
+        "tam": 53,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 60,
         "max_lineas": 1,
-        "alinear": "izq",
-        "color": "#FFFFFF"
+        "alinear": "centro"
       },
       "nombre": {
-        "x": 209,
-        "y": 1612,
-        "w": 380,
-        "tam": 30,
-        "fuente": "Poppins-Medium.ttf",
-        "interlineado": 36,
-        "max_lineas": 4,
-        "alinear": "izq",
-        "color": "#FFFFFF"
+        "x": 41,
+        "y": 1524,
+        "w": 999,
+        "tam": 28,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 41,
+        "max_lineas": 2,
+        "alinear": "centro"
       },
       "sku": {
-        "x": 209,
-        "y": 1681,
-        "w": 380,
-        "tam": 18,
+        "x": 124,
+        "y": 1573,
+        "w": 833,
+        "tam": 22,
         "fuente": "Poppins-Regular.ttf",
-        "interlineado": 22,
-        "max_lineas": 1,
-        "alinear": "izq",
-        "color": "#FFFFFF"
-      },
-      "precio": {
-        "x": 790,
-        "y": 1601,
-        "alinear": "centro",
-        "tam_simbolo": 54,
-        "tam_numero": 92,
-        "fuente": "Poppins-ExtraBold.ttf",
-        "separacion": 9,
-        "tracking": -2,
-        "simbolo_v": "medio",
         "color": "#FFFFFF",
-        "simbolo": "S/",
-        "chapa": {
-          "alto": 121,
-          "pad_x": 26,
-          "radio": 15,
-          "color": "#FFA002"
-        }
+        "interlineado": 22,
+        "alinear": "centro",
+        "max_lineas": 1
       },
       "legales": {
-        "x": 70,
-        "y": 1812,
-        "w": 940,
+        "x": 65,
+        "y": 1848,
+        "w": 950,
         "tam": 12,
         "fuente": "Poppins-Regular.ttf",
         "fuente_negrita": "Poppins-SemiBold.ttf",
         "color": "#FFFFFF",
         "interlineado": 15,
         "justificar": true
-      }
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-EFE",
+          "archivo": "compra_aqui_sin_fondo.png",
+          "x": 381,
+          "y": 1654,
+          "w": 319,
+          "h": 62
+        }
+      ]
     },
     "DISPLAY": {
       "foto": {
-        "x": 420,
-        "y": 25,
-        "w": 460,
-        "h": 460,
+        "x": 481,
+        "y": 71,
+        "w": 411,
+        "h": 413,
         "alinear_h": "centro",
         "alinear_v": "arriba"
       },
       "marca": {
-        "x": 90,
-        "y": 210,
+        "x": 75,
+        "y": 239,
         "w": 300,
-        "tam": 30,
-        "fuente": "Poppins-Medium.ttf",
-        "interlineado": 36,
+        "tam": 34,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 40,
         "alinear": "centro",
-        "max_lineas": 1,
-        "color": "#FFFFFF"
+        "max_lineas": 1
       },
       "nombre": {
-        "x": 90,
-        "y": 247,
-        "w": 300,
-        "tam": 20,
-        "fuente": "Poppins-Medium.ttf",
-        "interlineado": 25,
+        "x": 32,
+        "y": 284,
+        "w": 387,
+        "tam": 19,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 27,
         "max_lineas": 2,
-        "alinear": "centro",
-        "color": "#FFFFFF"
+        "alinear": "centro"
       },
       "sku": {
-        "x": 90,
-        "y": 302,
-        "w": 300,
-        "tam": 15,
+        "x": 8,
+        "y": 335,
+        "w": 436,
+        "tam": 13,
         "fuente": "Poppins-Regular.ttf",
-        "interlineado": 18,
-        "alinear": "centro",
-        "max_lineas": 1,
-        "color": "#FFFFFF"
-      },
-      "precio": {
-        "x": 240,
-        "y": 360,
-        "alinear": "centro",
-        "tam_simbolo": 30,
-        "tam_numero": 60,
-        "fuente": "Poppins-ExtraBold.ttf",
-        "separacion": 8,
-        "tracking": -3,
-        "simbolo_v": "medio",
         "color": "#FFFFFF",
-        "simbolo": "S/",
-        "chapa": {
-          "alto": 72,
-          "pad_x": 20,
-          "radio": 15,
-          "color": "#FFA002"
-        }
+        "interlineado": 16,
+        "alinear": "centro",
+        "max_lineas": 1
       },
       "legales": {
         "x": 40,
-        "y": 493,
+        "y": 495,
         "w": 920,
-        "tam": 8,
+        "tam": 7,
         "fuente": "Poppins-Regular.ttf",
         "fuente_negrita": "Poppins-SemiBold.ttf",
         "color": "#FFFFFF",
-        "interlineado": 10,
+        "interlineado": 9,
         "justificar": true
-      }
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-EFE",
+          "archivo": "compra_aqui_sin_fondo.png",
+          "x": 129,
+          "y": 395,
+          "w": 193,
+          "h": 38
+        }
+      ]
     }
   }
 }
