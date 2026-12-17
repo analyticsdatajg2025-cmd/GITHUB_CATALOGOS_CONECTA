@@ -1,46 +1,46 @@
 {
   "nombre": "AÑO NUEVO",
   "tienda": "LC",
-  "comentario": "",
+  "comentario": "Basado en «NAVIDAD 2»",
   "campana": "AÑO NUEVO",
   "base": "LC",
-  "actualizado": "2026-12-17 19:48",
+  "actualizado": "2026-12-17 20:17",
   "formatos": {
     "PPL": {
       "foto": {
-        "x": 166,
-        "y": 262,
-        "w": 779,
-        "h": 598,
+        "x": 430,
+        "y": 252,
+        "w": 639,
+        "h": 577,
         "alinear_h": "centro",
         "alinear_v": "arriba"
       },
       "marca": {
-        "x": 200,
-        "y": 904,
-        "w": 450,
+        "x": 29,
+        "y": 500,
+        "w": 435,
         "tam": 43,
         "fuente": "HurmeGeometricSans1 Bold.otf",
         "color": "#FFFFFF",
         "interlineado": 48,
         "max_lineas": 1,
-        "alinear": "izq"
+        "alinear": "centro"
       },
       "nombre": {
-        "x": 200,
-        "y": 951,
-        "w": 470,
-        "tam": 23,
+        "x": 40,
+        "y": 562,
+        "w": 412,
+        "tam": 22,
         "fuente": "HurmeGeometricSans1 Bold.otf",
         "color": "#FFFFFF",
         "interlineado": 30,
         "max_lineas": 2,
-        "alinear": "izq"
+        "alinear": "centro"
       },
       "sku": {
-        "x": 720,
-        "y": 959,
-        "w": 200,
+        "x": 23,
+        "y": 618,
+        "w": 448,
         "tam": 14,
         "fuente": "HurmeGeometricSans1.otf",
         "color": "#FFFFFF",
@@ -48,23 +48,9 @@
         "alinear": "centro",
         "max_lineas": 1
       },
-      "precio": {
-        "x": 820,
-        "y": 921,
-        "alinear": "centro",
-        "tam_simbolo": 36,
-        "tam_numero": 85,
-        "fuente": "HurmeGeometricSans1 Bold.otf",
-        "separacion": 15,
-        "tracking": 0,
-        "simbolo_v": "base",
-        "color": "#FFFFFF",
-        "simbolo": "S/",
-        "chapa": null
-      },
       "legales": {
         "x": 50,
-        "y": 1032,
+        "y": 1030,
         "w": 980,
         "tam": 11,
         "fuente": "HurmeGeometricSans1.otf",
@@ -72,67 +58,63 @@
         "color": "#FFFFFF",
         "interlineado": 14,
         "justificar": true
-      }
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 425,
+          "y": 862,
+          "w": 231,
+          "h": 77
+        }
+      ]
     },
     "STORY": {
       "foto": {
-        "x": 117,
-        "y": 640,
-        "w": 845,
-        "h": 845,
+        "x": 129,
+        "y": 653,
+        "w": 824,
+        "h": 824,
         "alinear_h": "centro",
         "alinear_v": "arriba"
       },
       "marca": {
-        "x": 150,
-        "y": 1592,
-        "w": 460,
+        "x": 208,
+        "y": 1559,
+        "w": 664,
         "tam": 53,
         "fuente": "HurmeGeometricSans1 Bold.otf",
         "color": "#FFFFFF",
         "interlineado": 60,
         "max_lineas": 1,
-        "alinear": "izq"
+        "alinear": "centro"
       },
       "nombre": {
-        "x": 150,
-        "y": 1650,
-        "w": 460,
-        "tam": 32,
+        "x": 42,
+        "y": 1621,
+        "w": 999,
+        "tam": 28,
         "fuente": "HurmeGeometricSans1 Bold.otf",
         "color": "#FFFFFF",
-        "interlineado": 40,
+        "interlineado": 41,
         "max_lineas": 2,
-        "alinear": "izq"
+        "alinear": "centro"
       },
       "sku": {
-        "x": 680,
-        "y": 1675,
-        "w": 200,
-        "tam": 18,
+        "x": 152,
+        "y": 1668,
+        "w": 779,
+        "tam": 22,
         "fuente": "HurmeGeometricSans1.otf",
         "color": "#FFFFFF",
         "interlineado": 22,
         "alinear": "centro",
         "max_lineas": 1
       },
-      "precio": {
-        "x": 936,
-        "y": 1622,
-        "alinear": "der",
-        "tam_simbolo": 42,
-        "tam_numero": 106,
-        "fuente": "HurmeGeometricSans1 Bold.otf",
-        "separacion": 20,
-        "tracking": 0,
-        "simbolo_v": "base",
-        "color": "#FFFFFF",
-        "simbolo": "S/",
-        "chapa": null
-      },
       "legales": {
         "x": 65,
-        "y": 1807,
+        "y": 1850,
         "w": 950,
         "tam": 12,
         "fuente": "HurmeGeometricSans1.otf",
@@ -140,20 +122,30 @@
         "color": "#FFFFFF",
         "interlineado": 15,
         "justificar": true
-      }
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 403,
+          "y": 1688,
+          "w": 275,
+          "h": 92
+        }
+      ]
     },
     "DISPLAY": {
       "foto": {
-        "x": 144,
-        "y": 88,
-        "w": 407,
-        "h": 407,
+        "x": 163,
+        "y": 91,
+        "w": 389,
+        "h": 389,
         "alinear_h": "centro",
         "alinear_v": "arriba"
       },
       "marca": {
-        "x": 624,
-        "y": 207,
+        "x": 603,
+        "y": 221,
         "w": 300,
         "tam": 34,
         "fuente": "HurmeGeometricSans1 Bold.otf",
@@ -163,10 +155,10 @@
         "max_lineas": 1
       },
       "nombre": {
-        "x": 624,
-        "y": 248,
-        "w": 300,
-        "tam": 20,
+        "x": 551,
+        "y": 270,
+        "w": 404,
+        "tam": 19,
         "fuente": "HurmeGeometricSans1 Bold.otf",
         "color": "#FFFFFF",
         "interlineado": 27,
@@ -174,9 +166,9 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 674,
-        "y": 414,
-        "w": 200,
+        "x": 563,
+        "y": 298,
+        "w": 381,
         "tam": 13,
         "fuente": "HurmeGeometricSans1.otf",
         "color": "#FFFFFF",
@@ -184,23 +176,9 @@
         "alinear": "centro",
         "max_lineas": 1
       },
-      "precio": {
-        "x": 774,
-        "y": 380,
-        "alinear": "centro",
-        "tam_simbolo": 30,
-        "tam_numero": 75,
-        "fuente": "HurmeGeometricSans1 Bold.otf",
-        "separacion": 15,
-        "tracking": 0,
-        "simbolo_v": "base",
-        "color": "#FFFFFF",
-        "simbolo": "S/",
-        "chapa": null
-      },
       "legales": {
         "x": 40,
-        "y": 511,
+        "y": 497,
         "w": 920,
         "tam": 7,
         "fuente": "HurmeGeometricSans1.otf",
@@ -208,7 +186,17 @@
         "color": "#FFFFFF",
         "interlineado": 9,
         "justificar": true
-      }
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 675,
+          "y": 341,
+          "w": 157,
+          "h": 52
+        }
+      ]
     }
   }
 }
