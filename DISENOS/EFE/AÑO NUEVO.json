@@ -1,0 +1,229 @@
+{
+  "nombre": "AÑO NUEVO",
+  "tienda": "EFE",
+  "comentario": "",
+  "campana": "AÑO NUEVO",
+  "base": "EFERTON",
+  "actualizado": "2026-12-17 19:40",
+  "formatos": {
+    "PPL": {
+      "foto": {
+        "x": 217,
+        "y": 183,
+        "w": 647,
+        "h": 670,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 120,
+        "y": 896,
+        "w": 220,
+        "tam": 30,
+        "fuente": "Poppins-Medium.ttf",
+        "interlineado": 36,
+        "max_lineas": 1,
+        "alinear": "izq",
+        "color": "#FFFFFF"
+      },
+      "nombre": {
+        "x": 350,
+        "y": 867,
+        "w": 300,
+        "tam": 25,
+        "fuente": "Poppins-Medium.ttf",
+        "interlineado": 28,
+        "max_lineas": 3,
+        "alinear": "centro",
+        "color": "#FFFFFF"
+      },
+      "sku": {
+        "x": 350,
+        "y": 926,
+        "w": 300,
+        "tam": 22,
+        "fuente": "Poppins-Regular.ttf",
+        "interlineado": 26,
+        "alinear": "centro",
+        "max_lineas": 1,
+        "color": "#FFFFFF"
+      },
+      "precio": {
+        "x": 860,
+        "y": 896,
+        "alinear": "centro",
+        "tam_simbolo": 35,
+        "tam_numero": 90,
+        "fuente": "Poppins-ExtraBold.ttf",
+        "separacion": 8,
+        "tracking": -3,
+        "simbolo_v": "medio",
+        "color": "#FFFFFF",
+        "simbolo": "S/",
+        "chapa": {
+          "alto": 108,
+          "pad_x": 20,
+          "radio": 15,
+          "color": "#FFA002"
+        }
+      },
+      "legales": {
+        "x": 90,
+        "y": 1008,
+        "w": 900,
+        "tam": 10,
+        "fuente": "Poppins-Regular.ttf",
+        "fuente_negrita": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 13,
+        "justificar": true
+      }
+    },
+    "STORY": {
+      "foto": {
+        "x": 62,
+        "y": 526,
+        "w": 956,
+        "h": 956,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 209,
+        "y": 1564,
+        "w": 380,
+        "tam": 44,
+        "fuente": "Poppins-Medium.ttf",
+        "interlineado": 52,
+        "max_lineas": 1,
+        "alinear": "izq",
+        "color": "#FFFFFF"
+      },
+      "nombre": {
+        "x": 209,
+        "y": 1612,
+        "w": 380,
+        "tam": 30,
+        "fuente": "Poppins-Medium.ttf",
+        "interlineado": 36,
+        "max_lineas": 4,
+        "alinear": "izq",
+        "color": "#FFFFFF"
+      },
+      "sku": {
+        "x": 209,
+        "y": 1681,
+        "w": 380,
+        "tam": 18,
+        "fuente": "Poppins-Regular.ttf",
+        "interlineado": 22,
+        "max_lineas": 1,
+        "alinear": "izq",
+        "color": "#FFFFFF"
+      },
+      "precio": {
+        "x": 790,
+        "y": 1601,
+        "alinear": "centro",
+        "tam_simbolo": 54,
+        "tam_numero": 92,
+        "fuente": "Poppins-ExtraBold.ttf",
+        "separacion": 9,
+        "tracking": -2,
+        "simbolo_v": "medio",
+        "color": "#FFFFFF",
+        "simbolo": "S/",
+        "chapa": {
+          "alto": 121,
+          "pad_x": 26,
+          "radio": 15,
+          "color": "#FFA002"
+        }
+      },
+      "legales": {
+        "x": 70,
+        "y": 1812,
+        "w": 940,
+        "tam": 12,
+        "fuente": "Poppins-Regular.ttf",
+        "fuente_negrita": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 15,
+        "justificar": true
+      }
+    },
+    "DISPLAY": {
+      "foto": {
+        "x": 420,
+        "y": 25,
+        "w": 460,
+        "h": 460,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 90,
+        "y": 210,
+        "w": 300,
+        "tam": 30,
+        "fuente": "Poppins-Medium.ttf",
+        "interlineado": 36,
+        "alinear": "centro",
+        "max_lineas": 1,
+        "color": "#FFFFFF"
+      },
+      "nombre": {
+        "x": 90,
+        "y": 247,
+        "w": 300,
+        "tam": 20,
+        "fuente": "Poppins-Medium.ttf",
+        "interlineado": 25,
+        "max_lineas": 2,
+        "alinear": "centro",
+        "color": "#FFFFFF"
+      },
+      "sku": {
+        "x": 90,
+        "y": 302,
+        "w": 300,
+        "tam": 15,
+        "fuente": "Poppins-Regular.ttf",
+        "interlineado": 18,
+        "alinear": "centro",
+        "max_lineas": 1,
+        "color": "#FFFFFF"
+      },
+      "precio": {
+        "x": 240,
+        "y": 360,
+        "alinear": "centro",
+        "tam_simbolo": 30,
+        "tam_numero": 60,
+        "fuente": "Poppins-ExtraBold.ttf",
+        "separacion": 8,
+        "tracking": -3,
+        "simbolo_v": "medio",
+        "color": "#FFFFFF",
+        "simbolo": "S/",
+        "chapa": {
+          "alto": 72,
+          "pad_x": 20,
+          "radio": 15,
+          "color": "#FFA002"
+        }
+      },
+      "legales": {
+        "x": 40,
+        "y": 493,
+        "w": 920,
+        "tam": 8,
+        "fuente": "Poppins-Regular.ttf",
+        "fuente_negrita": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 10,
+        "justificar": true
+      }
+    }
+  }
+}
