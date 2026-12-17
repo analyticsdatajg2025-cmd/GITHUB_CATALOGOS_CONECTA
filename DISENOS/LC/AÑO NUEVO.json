@@ -4,7 +4,7 @@
   "comentario": "Basado en «NAVIDAD 2»",
   "campana": "AÑO NUEVO",
   "base": "LC",
-  "actualizado": "2026-12-17 20:25",
+  "actualizado": "2026-12-17 20:28",
   "formatos": {
     "PPL": {
       "foto": {
@@ -155,8 +155,8 @@
         "max_lineas": 1
       },
       "nombre": {
-        "x": 551,
-        "y": 261,
+        "x": 552,
+        "y": 258,
         "w": 404,
         "tam": 19,
         "fuente": "HurmeGeometricSans1 Bold.otf",
@@ -166,8 +166,8 @@
         "alinear": "centro"
       },
       "sku": {
-        "x": 563,
-        "y": 312,
+        "x": 564,
+        "y": 324,
         "w": 381,
         "tam": 13,
         "fuente": "HurmeGeometricSans1.otf",
