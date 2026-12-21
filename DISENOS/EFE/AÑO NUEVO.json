@@ -4,7 +4,7 @@
   "comentario": "Basado en «NAVIDAD 2»",
   "campana": "AÑO NUEVO",
   "base": "EFERTON",
-  "actualizado": "2026-12-17 20:20",
+  "actualizado": "2026-12-21 23:03",
   "formatos": {
     "PPL": {
       "foto": {
@@ -195,6 +195,70 @@
           "y": 395,
           "w": 193,
           "h": 38
+        }
+      ]
+    },
+    "FEED": {
+      "foto": {
+        "x": 392,
+        "y": 319,
+        "w": 568,
+        "h": 562,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 16,
+        "y": 566,
+        "w": 387,
+        "tam": 38,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 43,
+        "max_lineas": 1,
+        "alinear": "centro"
+      },
+      "nombre": {
+        "x": 15,
+        "y": 621,
+        "w": 388,
+        "tam": 20,
+        "fuente": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 27,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 17,
+        "y": 674,
+        "w": 385,
+        "tam": 12,
+        "fuente": "Poppins-Regular.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 15,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 44,
+        "y": 1142,
+        "w": 871,
+        "tam": 10,
+        "fuente": "Poppins-Regular.ttf",
+        "fuente_negrita": "Poppins-SemiBold.ttf",
+        "color": "#FFFFFF",
+        "interlineado": 12,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-EFE",
+          "archivo": "compra_aqui_sin_fondo.png",
+          "x": 339,
+          "y": 913,
+          "w": 284,
+          "h": 55
         }
       ]
     }
