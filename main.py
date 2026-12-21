@@ -8,7 +8,7 @@
 #   TIENDAS         LC, EFE o las dos (por defecto las dos)
 #   DISENO_LC       nombre del diseño a usar en LC   (vacio = el que se llama igual que la campaña)
 #   DISENO_EFE      nombre del diseño a usar en EFE  (idem)
-#   FORMATOS        PPL, STORY, DISPLAY separados por coma
+#   FORMATOS        PPL, STORY, DISPLAY, FEED separados por coma
 #                   (FLYER desactivado desde 2026-11-09: ya no hay flyers)
 #   SKUS            SKUs separados por coma
 #   MARCAS          marcas separadas por coma
@@ -57,7 +57,7 @@ SOLO_FALTANTES = opcion_si("SOLO_FALTANTES")
 # Solo en ese caso se borra 'Resultados' (desde la fila 2, todas las columnas) y se escribe de nuevo.
 # En corridas parciales NO se borra: se actualiza la misma fila o se agrega una al final, para no
 # perder los links de las demas piezas.
-FORMATOS_ACTIVOS = ["PPL", "STORY", "DISPLAY"]   # FLYER desactivado (2026-11-09)
+FORMATOS_ACTIVOS = ["PPL", "STORY", "DISPLAY", "FEED"]   # FLYER desactivado (2026-11-09)
 CORRIDA_COMPLETA = (set(TIENDAS) == set(MOTORES) and not SKUS and not MARCAS and not SOLO_FALTANTES
                     and (not FORMATOS or set(FORMATOS_ACTIVOS) <= set(FORMATOS)))
 
@@ -219,7 +219,7 @@ def main():
         print(f"\n===== {tienda}: {len(d)} filas en el Sheet" +
               (f" | diseño elegido: {DISENOS[tienda]}" if DISENOS[tienda] else ""))
 
-        # Piezas individuales (PPL, STORY, DISPLAY). Las filas FLYER se ignoran.
+        # Piezas individuales (PPL, STORY, DISPLAY, FEED). Las filas FLYER se ignoran.
         for _, row in d[~formato_col.isin(["FLYER", "", "0"])].iterrows():
             f_v = str(row["Formato"]).upper().strip()
             vigentes.add(motor.ruta_salida(tienda, row))

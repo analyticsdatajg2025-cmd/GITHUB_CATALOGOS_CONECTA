@@ -4,6 +4,10 @@ Automatizar diseños como Story, PPL y Display para conecta (EFE y LC).
 > **Flyers desactivados desde 2026-11-09.** El código de flyers quedó comentado en `main.py`
 > y en los programas clásicos; las filas FLYER del Sheet se ignoran.
 
+> **Formato FEED 4:5 (960 × 1200 px).** Solo se dibuja con un diseño hecho en el Calibrador.
+> Si la campaña no tiene diseño FEED, la fila se salta con el aviso «❌ FORMATO SIN DISEÑO».
+> Los programas clásicos ignoran las filas FEED.
+
 ## Cómo se generan las piezas
 1. Comercial llena **Hoja 1** del Sheet. La columna «Tipo de diseño» es la campaña.
 2. GitHub → **Actions → Catalogo Conecta Automation → Run workflow** (o desde el Calibrador, más adelante).

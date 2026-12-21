@@ -103,7 +103,12 @@ MEDIDAS_FORMATO = {
     "STORY":   (1080, 1920),
     "FLYER":   (1080, 1920),
     "DISPLAY": (1000,  526),
+    "FEED":    ( 960, 1200),
 }
+
+# Formatos que solo se dibujan con un diseño hecho en el Calibrador (no tienen
+# coordenadas clásicas). Sin diseño para la campaña, la fila se salta.
+SOLO_CALIBRADOR = {"FEED"}
 
 # --- AJUSTE: margenes espejados (texto a un lado / preciador al otro) ---
 STORY_MARGEN = 209   # margen lateral del bloque de texto y del preciador en STORY
@@ -456,7 +461,7 @@ def layout_de(tipo, formato):
 # Por eso lo que ves en el Calibrador es lo que sale en la pieza.
 #
 # Coordenadas en pixeles del lienzo real (PPL 1080x1080, STORY/FLYER 1080x1920,
-# DISPLAY 1000x526).
+# DISPLAY 1000x526, FEED 960x1200).
 #   foto    : x, y, w, h = caja donde entra la foto (nunca se agranda)
 #   textos  : x, w = caja horizontal;  y = linea base de la primera linea
 #   precio  : x = borde izq / centro / borde der del bloque segun "alinear"
@@ -839,6 +844,10 @@ def generar_diseno(data_input, color_version="AMARILLO"):
 
     # LAYOUTS: si esta campaña/formato fue diseñada en el Calibrador, se dibuja con el motor
     _lay = layout_de(tipo, formato)
+    if not _lay and formato in SOLO_CALIBRADOR:
+        print(f"❌ FORMATO SIN DISEÑO: {formato} solo se dibuja con un diseño del Calibrador "
+              f"y la campaña «{tipo}» no tiene uno para {formato}. Se salta la fila.")
+        return None
     if _lay:
         dibujar_layout(img, draw, _lay, data_input, path_fonts, path_fondos)
     elif formato == "FLYER":

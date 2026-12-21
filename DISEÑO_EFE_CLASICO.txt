@@ -559,7 +559,7 @@ filas_para_google = []
 # Ciclo 1: Productos Individuales
 for idx, row in data.iterrows():
     f_v = str(row['Formato']).upper().strip()
-    if f_v in ["FLYER", "", "0"]: continue
+    if f_v in ["FLYER", "FEED", "", "0"]: continue
     tienda = TIENDA_SCRIPT  # CAMBIO: antes row.get('Tienda', 'LC')
     sku_val = str(row['SKU']).replace("/", "-").replace("\\", "-")
     llave = f"{sku_val}_{f_v}_{tienda}".upper()  # CAMBIO: queda SKU_FORMATO_EFE
