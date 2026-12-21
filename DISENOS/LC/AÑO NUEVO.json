@@ -4,7 +4,7 @@
   "comentario": "Basado en «NAVIDAD 2»",
   "campana": "AÑO NUEVO",
   "base": "LC",
-  "actualizado": "2026-12-17 20:28",
+  "actualizado": "2026-12-21 23:03",
   "formatos": {
     "PPL": {
       "foto": {
@@ -195,6 +195,70 @@
           "y": 341,
           "w": 157,
           "h": 52
+        }
+      ]
+    },
+    "FEED": {
+      "foto": {
+        "x": 382,
+        "y": 344,
+        "w": 568,
+        "h": 513,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 26,
+        "y": 564,
+        "w": 387,
+        "tam": 38,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 43,
+        "max_lineas": 1,
+        "alinear": "centro"
+      },
+      "nombre": {
+        "x": 36,
+        "y": 620,
+        "w": 366,
+        "tam": 20,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 27,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 20,
+        "y": 676,
+        "w": 398,
+        "tam": 12,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#FFFFFF",
+        "interlineado": 15,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 44,
+        "y": 1156,
+        "w": 871,
+        "tam": 10,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#FFFFFF",
+        "interlineado": 12,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 378,
+          "y": 886,
+          "w": 205,
+          "h": 68
         }
       ]
     }
