@@ -4,7 +4,7 @@
   "comentario": "Basado en «NAVIDAD 2»",
   "campana": "AÑO NUEVO",
   "base": "EFERTON",
-  "actualizado": "2026-12-21 23:03",
+  "actualizado": "2026-12-22 15:27",
   "formatos": {
     "PPL": {
       "foto": {
@@ -255,8 +255,8 @@
         {
           "etiqueta": "cta-EFE",
           "archivo": "compra_aqui_sin_fondo.png",
-          "x": 339,
-          "y": 913,
+          "x": 338,
+          "y": 948,
           "w": 284,
           "h": 55
         }
