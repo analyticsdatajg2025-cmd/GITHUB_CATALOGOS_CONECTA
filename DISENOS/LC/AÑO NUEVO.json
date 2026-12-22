@@ -4,7 +4,7 @@
   "comentario": "Basado en «NAVIDAD 2»",
   "campana": "AÑO NUEVO",
   "base": "LC",
-  "actualizado": "2026-12-21 23:03",
+  "actualizado": "2026-12-22 15:27",
   "formatos": {
     "PPL": {
       "foto": {
@@ -256,7 +256,7 @@
           "etiqueta": "cta-LC",
           "archivo": "Botón amarillo “Compra aquí” (1).png",
           "x": 378,
-          "y": 886,
+          "y": 943,
           "w": 205,
           "h": 68
         }
