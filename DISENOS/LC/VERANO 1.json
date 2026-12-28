@@ -1,0 +1,266 @@
+{
+  "nombre": "VERANO 1",
+  "tienda": "LC",
+  "comentario": "Basado en «AÑO NUEVO»",
+  "campana": "VERANO 1",
+  "base": "LC",
+  "actualizado": "2026-12-28 22:23",
+  "formatos": {
+    "PPL": {
+      "foto": {
+        "x": 430,
+        "y": 266,
+        "w": 639,
+        "h": 577,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 29,
+        "y": 567,
+        "w": 435,
+        "tam": 43,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 48,
+        "max_lineas": 1,
+        "alinear": "centro"
+      },
+      "nombre": {
+        "x": 40,
+        "y": 628,
+        "w": 412,
+        "tam": 22,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 30,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 23,
+        "y": 676,
+        "w": 448,
+        "tam": 14,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#000000",
+        "interlineado": 17,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 50,
+        "y": 1017,
+        "w": 980,
+        "tam": 11,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 14,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 425,
+          "y": 862,
+          "w": 231,
+          "h": 77
+        }
+      ]
+    },
+    "STORY": {
+      "foto": {
+        "x": 129,
+        "y": 521,
+        "w": 824,
+        "h": 824,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 208,
+        "y": 1457,
+        "w": 664,
+        "tam": 53,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 60,
+        "max_lineas": 1,
+        "alinear": "centro"
+      },
+      "nombre": {
+        "x": 42,
+        "y": 1534,
+        "w": 999,
+        "tam": 28,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 41,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 152,
+        "y": 1596,
+        "w": 779,
+        "tam": 22,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#000000",
+        "interlineado": 22,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 65,
+        "y": 1833,
+        "w": 950,
+        "tam": 12,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 15,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 403,
+          "y": 1677,
+          "w": 275,
+          "h": 92
+        }
+      ]
+    },
+    "DISPLAY": {
+      "foto": {
+        "x": 71,
+        "y": 60,
+        "w": 410,
+        "h": 410,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 610,
+        "y": 254,
+        "w": 300,
+        "tam": 34,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 40,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "nombre": {
+        "x": 558,
+        "y": 306,
+        "w": 404,
+        "tam": 19,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 27,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 570,
+        "y": 341,
+        "w": 381,
+        "tam": 13,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#000000",
+        "interlineado": 16,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 40,
+        "y": 497,
+        "w": 920,
+        "tam": 7,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 9,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 681,
+          "y": 390,
+          "w": 157,
+          "h": 52
+        }
+      ]
+    },
+    "FEED": {
+      "foto": {
+        "x": 392,
+        "y": 408,
+        "w": 568,
+        "h": 513,
+        "alinear_h": "centro",
+        "alinear_v": "arriba"
+      },
+      "marca": {
+        "x": 26,
+        "y": 655,
+        "w": 387,
+        "tam": 38,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 43,
+        "max_lineas": 1,
+        "alinear": "centro"
+      },
+      "nombre": {
+        "x": 36,
+        "y": 712,
+        "w": 366,
+        "tam": 20,
+        "fuente": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 27,
+        "max_lineas": 2,
+        "alinear": "centro"
+      },
+      "sku": {
+        "x": 20,
+        "y": 765,
+        "w": 398,
+        "tam": 12,
+        "fuente": "HurmeGeometricSans1.otf",
+        "color": "#000000",
+        "interlineado": 15,
+        "alinear": "centro",
+        "max_lineas": 1
+      },
+      "legales": {
+        "x": 45,
+        "y": 1124,
+        "w": 871,
+        "tam": 10,
+        "fuente": "HurmeGeometricSans1.otf",
+        "fuente_negrita": "HurmeGeometricSans1 Bold.otf",
+        "color": "#000000",
+        "interlineado": 12,
+        "justificar": true
+      },
+      "imagenes": [
+        {
+          "etiqueta": "cta-LC",
+          "archivo": "Botón amarillo “Compra aquí” (1).png",
+          "x": 378,
+          "y": 986,
+          "w": 205,
+          "h": 68
+        }
+      ]
+    }
+  }
+}
