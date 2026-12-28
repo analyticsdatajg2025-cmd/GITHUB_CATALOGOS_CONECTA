@@ -4,7 +4,7 @@
   "comentario": "Basado en «AÑO NUEVO»",
   "campana": "VERANO 1",
   "base": "LC",
-  "actualizado": "2026-12-28 22:30",
+  "actualizado": "2026-12-28 22:34",
   "formatos": {
     "PPL": {
       "foto": {
@@ -39,7 +39,7 @@
       },
       "sku": {
         "x": 23,
-        "y": 696,
+        "y": 710,
         "w": 448,
         "tam": 14,
         "fuente": "HurmeGeometricSans1.otf",
