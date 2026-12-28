@@ -4,7 +4,7 @@
   "comentario": "Basado en «AÑO NUEVO»",
   "campana": "VERANO 1",
   "base": "EFERTON",
-  "actualizado": "2026-12-28 22:23",
+  "actualizado": "2026-12-28 22:30",
   "formatos": {
     "PPL": {
       "foto": {
@@ -39,7 +39,7 @@
       },
       "sku": {
         "x": 19,
-        "y": 675,
+        "y": 702,
         "w": 433,
         "tam": 14,
         "fuente": "Poppins-Regular.ttf",
@@ -167,7 +167,7 @@
       },
       "sku": {
         "x": 8,
-        "y": 335,
+        "y": 339,
         "w": 436,
         "tam": 13,
         "fuente": "Poppins-Regular.ttf",
@@ -231,7 +231,7 @@
       },
       "sku": {
         "x": 17,
-        "y": 717,
+        "y": 723,
         "w": 385,
         "tam": 12,
         "fuente": "Poppins-Regular.ttf",
