@@ -4,7 +4,7 @@
   "comentario": "Basado en «AÑO NUEVO»",
   "campana": "VERANO 1",
   "base": "LC",
-  "actualizado": "2026-12-28 22:23",
+  "actualizado": "2026-12-28 22:30",
   "formatos": {
     "PPL": {
       "foto": {
@@ -39,7 +39,7 @@
       },
       "sku": {
         "x": 23,
-        "y": 676,
+        "y": 696,
         "w": 448,
         "tam": 14,
         "fuente": "HurmeGeometricSans1.otf",
@@ -156,7 +156,7 @@
       },
       "nombre": {
         "x": 558,
-        "y": 306,
+        "y": 296,
         "w": 404,
         "tam": 19,
         "fuente": "HurmeGeometricSans1 Bold.otf",
@@ -167,7 +167,7 @@
       },
       "sku": {
         "x": 570,
-        "y": 341,
+        "y": 356,
         "w": 381,
         "tam": 13,
         "fuente": "HurmeGeometricSans1.otf",
@@ -231,7 +231,7 @@
       },
       "sku": {
         "x": 20,
-        "y": 765,
+        "y": 777,
         "w": 398,
         "tam": 12,
         "fuente": "HurmeGeometricSans1.otf",
